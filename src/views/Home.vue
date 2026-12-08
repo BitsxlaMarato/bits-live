@@ -8,7 +8,7 @@
           <div>
             <div class="panel-info text-centered" style="font-size: 13px">
               <p class="label text-normal"><b>Xarxa:</b> <span> BITSxMARATO </span></p> <br>
-              <p class="label text-normal"><b>Contrasenya:</b> <span> BITSxM25* </span> </p>
+              <p class="label text-normal"><b>Contrasenya:</b> <span> BITSxM26* </span> </p>
             </div>
           </div>
         </div>
@@ -17,21 +17,62 @@
             <h3 class="text-centered margin-bottom" style="margin-top: 0">Links</h3>
           </div>
           <div class="buttons margin-bottom">
-            <a target="_blank" href="https://bitsxlamarato-2025.devpost.com" class="external-link">Devpost</a>
+            <a target="_blank" href="https://bitsxlamarato-2026.devpost.com" class="external-link">Devpost</a>
+          </div>
+        <div class="buttons margin-bottom">
+          <a target="_blank" href="https://maps.app.goo.gl/KGH8xQPcxKtEfTmHA" class="external-link">Auditori Google Maps</a>
+        </div>
+        <div class="buttons margin-bottom">
+          <a target="_blank" href="https://maps.app.goo.gl/vc1wHyfjB7bLgrdH7" class="external-link">Edifici A6 Google Maps</a>
+        </div>
+        <div class="buttons margin-bottom">
+          <a target="_blank" href="https://maps.app.goo.gl/bU7B6rTv8UxtfTAKA" class="external-link">Sala d'Actes Google Maps</a>
+        </div>
+          <div>
+            <h3 class="text-centered margin-bottom" style="margin-top: 0">Recordatoris importants</h3>
           </div>
           <p><b>Estudiants de la FIB!</b> Recordeu que per obtenir els dos crèdits és obligatori penjar el projecte a Devpost i presentar-lo al jurat!</p>
+          <p><b>Compte!</b> Pujar el projecte al Devpost abans de les 12:00h del diumenge!</p>
         </div>
       </div>
       <div class="panel" style="align-self: flex-start;">
         <h1>Contacte</h1>
         <div class="text-centered">
           <p class="icon"><i class="fab fa-slack" aria-hidden="true"></i></p>
-          <span><a href="https://bitsxlamarat2025.slack.com" target="_blank">Slack bitsxlaMarato 2025</a></span>
+          <span><a href="https://bitsxlamarat2026.slack.com" target="_blank">Slack bitsxlaMarato 2026</a></span>
         </div>
         <div class="text-centered">
             <p class="icon"><i class="fa fa-envelope" aria-hidden="true"></i></p>
-            <span><a href="mailto:bitsxlamarato@fib.upc.edu" target="_blank">bitsxlamarato@fib.upc.edu</a></span>
+            <span><a href="mailto:bitsxlamarato.comunicacio.fib@upc.edu" target="_blank">bitsxlamarato.comunicacio.fib@upc.edu</a></span>
           </div>
+        <div>
+          <h3 class="text-centered margin-bottom">Xarxes socials de bitsxLaMarató</h3>
+          <div class="buttons">
+            <a class="ig" target="_blank" href="https://www.instagram.com/bitsxlamarato/"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a class="yt" target="_blank" href="https://www.linkedin.com/showcase/bitsxlamarato/"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <h3 class="text-centered margin-bottom" style="margin-top: 0">Organitzadors</h3>
+        <div>
+          <h3 class="text-centered margin-bottom">Xarxes socials de FIB</h3>
+          <div class="buttons">
+            <a class="fb" target="_blank" href="https://www.facebook.com/fib.upc"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+            <a class="tw" target="_blank" href="https://twitter.com/fib_upc"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+            <a class="ig" target="_blank" href="https://www.instagram.com/fib.upc/"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a class="yt" target="_blank" href="https://www.youtube.com/user/mediafib"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-centered margin-bottom">Xarxes socials del BSC-CNS</h3>
+          <div class="buttons">
+            <a class="yt" target="_blank" href="https://www.linkedin.com/company/barcelona-supercomputing-center"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
+            <a class="fb" target="_blank" href="https://www.facebook.com/BSCCNS"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+            <a class="tw" target="_blank" href="http://twitter.com/bsc_cns"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+            <a class="ig" target="_blank" href="https://www.instagram.com/bsc_cns/"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a class="yt" target="_blank" href="http://www.youtube.com/BSCCNS"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <!-- <a class="me" target="_blank" href="https://bsky.app/profile/bsc-cns.bsky.social"><i class="fa-brands fa-bluesky" aria-hidden="true"></i></a> -->
+          </div>
+        </div>
         <div>
           <h3 class="text-centered margin-bottom">Xarxes socials de Hackers@UPC</h3>
           <div class="buttons">
@@ -42,15 +83,6 @@
             <a class="yt" target="_blank" href="https://www.twitch.tv/hackersupc"><i class="fab fa-twitch" aria-hidden="true"></i></a>
             <a class="gt" target="_blank" href="https://github.com/hackupc"><i class="fab fa-github" aria-hidden="true"></i></a>
             <a class="me" target="_blank" href="https://medium.com/@hackupc"><i class="fab fa-medium" aria-hidden="true"></i></a>
-          </div>
-        </div>
-        <div>
-          <h3 class="text-centered margin-bottom">Xarxes socials de FIB</h3>
-          <div class="buttons">
-            <a class="fb" target="_blank" href="https://www.facebook.com/fib.upc"><i class="fab fa-facebook" aria-hidden="true"></i></a>
-            <a class="tw" target="_blank" href="https://twitter.com/fib_upc"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
-            <a class="ig" target="_blank" href="https://www.instagram.com/fib.upc/"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-            <a class="yt" target="_blank" href="https://www.youtube.com/user/mediafib"><i class="fab fa-youtube" aria-hidden="true"></i></a>
           </div>
         </div>
       </div>
@@ -97,9 +129,6 @@
               <p>Si entreu pel campus a través del carrer Santa Maria Cervelló i paseu pel costat de la barrera, trobareu a l'interior del campus un aparcament per motos.</p>
             </div>
           </div>
-        </div>
-        <div class="buttons margin-bottom">
-          <a target="_blank" href="https://goo.gl/maps/6cPXChrm9GZVXimC7" class="external-link">Google Maps</a>
         </div>
       </div>
     </div>
