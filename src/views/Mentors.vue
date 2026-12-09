@@ -157,8 +157,7 @@ l’IDIBELL.</p>
       </div>
       <div class="panel">
         <h1>Gladys Utrera - @Gladys Utrera</h1>
-          <p> Departament d'Arquitectura de Computadors. Investigador a l'UPC i BSC. Actualmente colabora activamente con los equipos de Rendimiento y de Flujos de Trabajo (Workflows) en la
-asignación eficiente de recursos y la ejecución de flujos de trabajo de modelos climáticos.</p>
+          <p> Departament d'Arquitectura de Computadors. Investigadora a l'UPC i BSC. Actualment col·labora activament amb els equips de Rendiment i de Fluxos de Treball (Workflows) en l'assignació eficient de recursos i l'execució de fluxos de treball de models climàtics.</p>
       </div>
     </div>
     <div class="container">
