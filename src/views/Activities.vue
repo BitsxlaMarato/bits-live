@@ -11,7 +11,7 @@
             <p class="icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></p>
             <span>A6001</span>
           </div>
-          <p class="margin-bottom"> Si estàs buscant un equip o un membre pel teu equip, aquesta és la teva oportunitat! Vine a l'aula A6002, on trobarem un equip per tu o completarem el teu! </p>
+          <p class="margin-bottom"> Si estàs buscant un equip o un membre pel teu equip, aquesta és la teva oportunitat! Vine a l'aula A6001, on trobarem un equip per tu o completarem el teu! </p>
         </div>
       </div>
       <div class="panel">
@@ -44,18 +44,18 @@
         </div>
       </div>-->
       <div class="panel large">
-        <h1 style="text-transform: uppercase;">Life game! Desmuntant mites contra el càncer!</h1>
+        <h1 style="text-transform: uppercase;">The Coord-Game Competition!</h1>
         <div>
           <div class="margin-bottom text-centered">
             <p class="icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></p>
             <span>A6001</span>
           </div>
           <p>
-            Tot i que les causes del càncer són complexes i encara no del tot conegudes —ja que hi intervenen múltiples factors, incloses les diferències individuals—, adoptar hàbits de vida saludables pot contribuir significativament a reduir el risc de patir-lo.
+           Com van les teves habilitats de coordinació amb el teu equip? Farem una competició entre equips i, a més, entendrem una mica que pot significar tenir un problema neuromuscular o neurodegeneratiu! Tindrem premis pels guanyadors!
           </p>
           <br>
           <p>
-            <strong>Activitat dirigida per: </strong>Neus Guerrero, de ICO.
+            <strong>Activitat dirigida per: </strong> Organizers de la bitsxLaMarató
           </p>
         </div>
       </div>

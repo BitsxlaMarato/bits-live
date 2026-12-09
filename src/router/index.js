@@ -8,6 +8,8 @@ import Live from '@/views/Live.vue';
 import Rules from '@/views/Rules.vue';
 import FullScreen from '@/views/FullScreen.vue';
 import Maps from '@/views/Maps.vue';
+import Mentors from '@/views/Mentors.vue';
+import Ajuda from '@/views/Ajuda.vue';
 
 Vue.use(VueRouter);
 
@@ -33,6 +35,11 @@ const routes = [
     component: Challenges,
   },
   {
+    path: '/mentors',
+    name: 'mentors',
+    component: Mentors,
+  },
+  {
     path: '/schedule',
     name: 'Schedule',
     component: Schedule,
@@ -51,6 +58,11 @@ const routes = [
     path: '/rules',
     name: 'Rules',
     component: Rules,
+  },
+  {
+    path: '/help',
+    name: 'help',
+    component: Ajuda,
   },
 
 ];
