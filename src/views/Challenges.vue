@@ -1,41 +1,50 @@
 <template>
   <div id="schedule" class="under-header padding-bottom">
-    <div class="container">
-      <!--<div class="panel large">
-        <h1>Accés a Marenostrum 4</h1>
-        <p>
-          Si per poder desenvolupar millor el teu repte necessites accés a MareNostrum4 durant aquest cap de setmana, el pots demanar contactant a qualsevol organizer al canal d' <span>#ajuda</span> de l'Slack i t'ajudaran a aconseguir accés.<br><br>
-          Això ha estat possible gràcies al Barcelona Supercomputing Center (BSC)!
-        </p>
-        <div>
-          <h4 class="text-centered margin-bottom">Xarxes socials BSC</h4>
-          <div class="buttons">
-            <a class="fb" target="_blank" href="https://www.facebook.com/BSCCNS"><i class="fab fa-facebook" aria-hidden="true"></i></a>
-            <a class="tw" target="_blank" href="https://twitter.com/bsc_cns"><i class="fab fa-twitter" aria-hidden="true"></i></a>
-            <a class="ig" target="_blank" href="https://www.instagram.com/bsc_cns/"><i class="fab fa-instagram" aria-hidden="true"></i></a>
-            <a class="yt" target="_blank" href="https://www.youtube.com/user/BSCCNS"><i class="fab fa-youtube" aria-hidden="true"></i></a>
-            <a class="li" target="_blank" href="https://www.linkedin.com/company/barcelona-supercomputing-center"><i class="fab fa-linkedin" aria-hidden="true"></i></a>
-          </div>
-        </div>
-      </div>-->
+     <div class="container">
       <div class="panel large">
-        <h1>Ataquem bé al tumor infantil medul·loblastoma!</h1>
+        <h1>Accés a Marenostrum 5</h1>
+        <p>
+          <br>
+          Si per poder desenvolupar millor el teu repte necessites accés a MareNostrum5 durant aquest cap de setmana, el pots demanar contactant a qualsevol organizer al canal d' <span>#ajuda</span> de l'Slack i t'ajudaran a aconseguir accés. Només es podrà donar un compte per equip.<br><br>
+          Això ha estat possible gràcies al Barcelona Supercomputing Center (BSC-CNS)!
+          <br>
+          <br>
+        </p>
+      </div>
+     </div>
+     <div class="container">
+        <div class="panel large">
+        <h1 class="activity-title">REPTES</h1>
+        </div>
+     </div>
+    <div class="container">
+      <div class="panel large">
+        <h1>Menjar i respirar amb seguretat: quan és el moment de la gastrostomia en l'ELA?</h1>
         <div class="text-centered">
           <p class="icon"><i class="fab fa-slack" aria-hidden="true"></i></p>
-          <span>ataquem-be</span>
+          <span>repte-menjar-i-respirar-amb-seguretat</span>
         </div>
         <div>
           <p class="margin-bottom">
-              El medul·loblastoma és un tumor infantil amb origen en l’etapa de gestació embrionària i que afecta el cerebel. El primer diagnòstic pot produir-se des del primer any de vida fins a l’edat adulta, tot i que sol situar-se entre els 6 i 8 anys d’edat. És un dels tumors del sistema nerviós central més presents entre els infants. Tot i això, és una malaltia rara: afecta 5 de cada milió d’individus. Aproximadament, un 70% dels pacients sobreviuen 5 anys després del diagnòstic, però menys del 50% sobreviuen 20 anys. Aquesta prognosis varia significativament depenent de l’edat i del subgrup. Els subgrups d’una malaltia descriuen diferents formes en què la mateixa malaltia pot afectar els pacients i solen dependre tant de característiques clíniques com moleculars. El medul·loblastoma es divideix en 4 subgrups: WNT, SHH, G3 i G4. WNT i SHH són subgrups ben diferenciats entre ells i de G3 i G4, afectant fins i tot diferents àrees del cerebel. Per la seva banda, G3 i G4 són més similars a nivell molecular i es consideren part d’un continu. Tanmateix, diferents pacients mostren afectacions distintes que es reflecteixen en la seva supervivència. Aquest projecte busca dilucidar, a nivell molecular, les diferències entre els individus que pertanyen als subgrups G3 i G4.          </p>
+Imagineu que cada àpat es converteix en un esforç. A mesura que avança l'esclerosi lateral amiotròfica (ELA), moltes persones tenen disfàgia (cada cop més dificultat per empassar), perden pes i corren el risc que el menjar els passi a la via respiratòria. La gastrostomia, un petit tub que permet alimentar-se directament a l'estómac, els ajuda a mantenir-se ben nodrits, hidratats i a menjar amb tranquil·litat. La dificultat és decidir quan col·locar-la. Alhora que costa més empassar, els músculs de la respiració també es van afeblint, i molts pacients acabaran necessitant ventilació no invasiva. Si s'espera massa, la persona pot arribar desnodrida i amb una respiració tan feble que la intervenció esdevé arriscada. Si es fa massa aviat, s'avança un procediment que potser encara no calia. Podem anticipar, per a cada persona amb ELA, quan arribarà el moment de la gastrostomia i si la respiració es deteriorarà abans?"
           <div>
             <h3 class="margin-bottom">Punt de vista tecnològic</h3>
             <p>
-              L’objectiu principal del repte consisteix a desenvolupar un algorisme que, a partir de les dades d’expressió genètica, pugui retornar una probabilitat que un pacient pertanyi als grups G3 o G4. Per a això, s’utilitzaran les dades de l’estudi de transcriptòmica més gran fins avui (https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE85217). Aquestes dades consisteixen en una taula amb 763 pacients i les dades d’expressió dels seus gens. A més, està disponible el grup al qual correspon cada pacient. Es recomana que aquest model es basi en intel·ligència artificial, concretament en el Conditional Variational Autoencoder (CVAE), un model que pot ser tant semi com totalment supervisat, aprenent de l’expressió i del grup de cada pacient. Fins ara, s’ha creat una mètrica similar (https://www.sciencedirect.com/science/article/pii/S2211124722009718 i https://www.sciencedirect.com/science/article/pii/S2211124722009718) basada en elements intermedis (coneguts com a “metagens”) d’un algorisme de representació dels gens. En canvi, en aquest projecte es busca atacar el problema directament a nivell dels gens. El model produït hauria de ser explicable, és a dir, hauríem de poder identificar els elements (gens) més importants que el model determina per assignar un grup o un altre.            </p>
+Us proposem, per exemple:
+<ol>
+<li>Predir, a partir de dades que es recullen habitualment a la consulta (l'escala funcional ALSFRS-R, el pes, la funció respiratòria…), quan una persona començarà a tenir problemes nutricionals importants.</li>
+<li>Predir quan la funció respiratòria arribarà als criteris d'inici de la ventilació no invasiva, i si això passarà abans que els problemes nutricionals, cas en què convindria avançar la gastrostomia.</li>
+<li>Actualitzar aquestes prediccions a cada nova visita, aprofitant tota la informació acumulada.</li>
+<li>Presentar-ho de manera entenedora per al neuròleg, el pacient i la família: una app, un tauler, una visualització de l'evolució</li>
+<li>…</li>
+</ol>
+Podeu fer servir estadística, aprenentatge automàtic, IA o qualsevol altre enfocament. Un bon punt de partida pot ser reproduir algun dels models ja publicats i intentar millorar-lo. Les solucions parcials també són benvingudes: una bona manera de visualitzar com evoluciona la malaltia ja seria un gran pas.
+            </p>
           </div>
           <div class="margin-bottom">
             <h3 class="margin-bottom">Punt de vista de la salut</h3>
             <p>
-              Els pacients de G3 mostren el pitjor pronòstic dins dels subgrups de medul·loblastoma: menys d’un 60% de supervivència 5 anys després del diagnòstic. En canvi, els pacients de G4 mostren un pronòstic més favorable. En conseqüència, l’agressivitat del tractament és diferent segons el grup assignat. Això comporta un risc: en un cas dubtós, se li podria assignar un tractament incorrecte. La creació d’un model que pugui definir, és a dir, personalitzar, una puntuació de pertinença a aquests dos subgrups, a més de determinar quins gens concrets justifiquen aquesta puntuació, podria ajudar a definir un tractament més ajustat a les necessitats de cada pacient.
+L'ELA és una malaltia neurodegenerativa que afecta les neurones que controlen els músculs. No hi ha dues persones que evolucionin igual: en algunes la deglució o la respiració s'afecten en pocs mesos, en altres trigaran anys. Les guies clíniques recomanen col·locar la gastrostomia abans que la funció respiratòria es deteriori, i iniciar la ventilació no invasiva quan apareixen uns criteris ben establerts, com la caiguda de la capacitat pulmonar o la dificultat per respirar estirat. Ja hi ha alguns models que ajuden a predir qui necessitarà una gastrostomia en els propers mesos (Lizio et al., 2026). Però s'han desenvolupat amb pocs pacients, fan una sola predicció en un moment concret i no tenen en compte alhora com evolucionaran la nutrició i la respiració. Una eina que s'actualitzés a cada visita i avisés amb mesos d'antelació permetria parlar-ne amb calma amb el pacient i la família, programar la gastrostomia i la ventilació en el millor moment i evitar procediments d'urgència.
             </p>
           </div>
           <br>
@@ -45,28 +54,28 @@
           </p>
           <br>
           <div class="margin-bottom text-centered">
-            <b>Proposa:</b> <span>BSC, Projecte Evenflow</span>
+            <b>Proposa:</b> <span>IDIBELL</span>
           </div>
         </div>
       </div>
       <div class="panel large">
-        <h1>Hack the Uterus!: el repte NEST (NSMP Endometrial Stratification Tool)</h1>
+        <h1>Demà, millor</h1>
         <div class="text-centered">
           <p class="icon"><i class="fab fa-slack" aria-hidden="true"></i></p>
-          <span>hack-the-uterus</span>
+          <span>repte-demà-millor</span>
         </div>
         <div>
           <p class="margin-bottom">
-              El càncer d'endometri és el tumor ginecològic més freqüent entre les dones dels països desenvolupats. Recentment, s'ha conegut l'existència de quatre gru`s moleculars. Tres d'ells ens donen molta informació del pronòstic de la malaltia, però hi ha un grup de pacients per als quals el pronòstic és incert: el grup molecular NSMP ("Non Specific Molecular Profile"). Aquest grup representa gairebé la meitat dels casos i és molt variat — hi ha dones que no tornaran a tenir cap problema i d’altres que poden patir una recaiguda o una metàstasi.          </p>
+Les malalties neurodegeneratives transformen la vida quotidiana de manera sovint imprevisible. La fatiga, els símptomes fluctuants i la necessitat creixent de suport dificulten la planificació del dia a dia i poden limitar l’autonomia, la vida laboral i les relacions socials. Alhora, una part important del cost de conviure amb la malaltia —teràpies, desplaçaments, adaptacions i cures— recau directament sobre les persones afectades i les seves famílies, sense quedar prou reflectida en les dades ni en les polítiques de suport. El repte és crear una solució digital que ajudi les persones a anticipar com poden trobar-se, comprendre millor els factors que influeixen en els seus símptomes i fer visible el cost real que assumeixen. A partir de registres personals i dades ambientals, la solució haurà d’aprendre patrons individuals, oferir prediccions comprensibles i convertir l’experiència quotidiana en informació útil per a les persones, els professionals sanitaris i la recerca.
           <div>
             <h3 class="margin-bottom">Punt de vista tecnològic</h3>
             <p>
-              El repte per als participants serà crear un model predictiu de risc utilitzant dades reals de pacients amb càncer d’endometri del grup NSMP. Els equips hauran d’analitzar variables com l’edat, el tipus de tumor o el tractament rebut, per descobrir patrons que ajudin a predir la probabilitat de recaiguda, i mostrar-los, de forma senzilla, als professionals de la salut.            </p>
+Dissenyar un prototip d’aplicació mòbil que integri dades personals i ambientals per generar prediccions individualitzades i explicables sobre l’evolució dels símptomes. La solució haurà d’incloure: Registre àgil i accessible: recollida diària de símptomes, fatiga, son, estrès i activitat física en menys de 30 segons, amb recursos de gamificació que afavoreixin l’adherència. Integració de dades ambientals: incorporació automàtica de variables meteorològiques com la temperatura, la humitat, la pressió atmosfèrica i les variacions brusques de temperatura. Predicció personalitzada i interpretable: model que identifiqui patrons individuals i estimi el risc de determinats símptomes, mostrant els factors que contribueixen a la predicció. Mòdul de cost ocult: registre de despeses associades a la malaltia, dates de sol·licitud i resolució dels ajuts, i càlcul del cost assumit abans de rebre'ls. Privacitat i ús responsable de les dades: consentiment explícit i granular, protecció de dades de salut i disseny orientat a la recerca. El prototip es podrà desenvolupar amb dades sintètiques calibrades amb la literatura i l’experiència de pacients, i explorar dades obertes com Floodlight Open i dades meteorològiques històriques. </p>
           </div>
           <div class="margin-bottom">
             <h3 class="margin-bottom">Punt de vista de la salut</h3>
             <p>
-              El repte NEST és poder predir el risc de cada pacient del grup NSMP, utilitzant la informació que ja tenim a les seves històries clíniques. Si aconseguim fer-ho, l'equip mèdic podrà adaptar millor els tractaments i evitar tant els excessos com les mancances terapèutiques. L’objectiu és desenvolupar una eina senzilla, visual i útil que pugui ajudar els professionals de la salut a prendre millors decisions en el futur.            </p>
+Com podem ajudar les persones amb esclerosi múltiple —i, potencialment, altres malalties neurodegeneratives com l’ELA— a conviure amb més autonomia amb una simptomatologia variable i difícil de preveure? La solució ha de permetre que la persona reconegui els seus patrons i possibles desencadenants, planifiqui millor l’activitat i el descans, i disposi d’informació longitudinal útil per compartir amb els professionals sanitaris. També ha de contribuir a quantificar la càrrega econòmica i de cures que assumeixen les persones i les famílies mentre esperen el reconeixement de la discapacitat o la dependència i l’accés als ajuts. L’objectiu no és substituir el diagnòstic ni les decisions clíniques, sinó reforçar l’autoconeixement, l’autonomia i la presa de decisions compartida, i generar evidència que contribueixi a millorar l’atenció i les polítiques de suport.  </p>
           </div>
           <br>
           <p>
@@ -75,28 +84,28 @@
           </p>
           <br>
           <div class="margin-bottom text-centered">
-            <b>Proposa:</b> <span>Sant Pau</span>
+            <b>Proposa:</b> <span>Hospital del Mar</span>
           </div>
         </div>
       </div>
       <div class="panel large">
-        <h1>Xuklis Quest: joc col·laboratiu per a joves en tractament oncològic</h1>
+        <h1>Plan Better, Research Better</h1>
         <div class="text-centered">
           <p class="icon"><i class="fab fa-slack" aria-hidden="true"></i></p>
-          <span>xuklis-quest</span>
+          <span>repte-plan-better-research-better</span>
         </div>
         <div>
           <p class="margin-bottom">
-              Creació d’un joc interactiu col·laboratiu pensat per a joves entre 12 i 18 anys que estan en tractament o seguiment de càncer, i que puguin participar-hi des de l’hospital, la Casa dels Xuklis o casa seva. L’objectiu és desenvolupar un entorn digital segur i tancat, on els participants resolguin enigmes, reptes i missions tipus gimcana o escape room, que estimulin la cooperació i la creativitat. El joc tindrà un moderador o dinamitzador (educador o voluntari AFANOC) que activi les sessions i guiï els grups. L’accés estaria disponible només en moments concrets, per afavorir la participació simultània i crear una sensació de comunitat.          </p>
+Participar en un estudi de recerca o assaig clínic sobre Alzheimer i altres malalties neurodegeneratives pot convertir-se en una petita cursa d’obstacles. Una mateixa persona pot necessitar una (o múltiples) visites mèdiques, avaluacions neuropsicològiques, analítiques, proves d’imatge o puncions lumbars, entre d’altres. Cadascuna té una durada, uns requisits previs, unes incompatibilitats i unes disponibilitats diferents.</p>
           <div>
             <h3 class="margin-bottom">Punt de vista tecnològic</h3>
             <p>
-              Desenvolupament d’un entorn gamificat tancat i segur, amb control d’accés i gestió de sessions. Creació d’un sistema interactiu multiusuari, amb reptes cooperatius i canals de comunicació guiats. Possibilitat d’explorar intel·ligència artificial per adaptar reptes segons l’edat o estat d’ànim. Integració amb eines web o mòbils accessibles des de dispositius hospitalaris o personals.            </p>
+El repte consisteix a transformar un problema real de planificació i optimització en una eina útil i intuïtiva. Els equips disposaran d’un conjunt de dades sintètiques amb les característiques del participant, les proves que ha de realitzar, la seva durada, disponibilitats, requisits previs i possibles incompatibilitats. A partir d’aquesta informació hauran de proposar un sistema capaç de generar una ruta eficient i, idealment, adaptar-la quan apareguin canvis o imprevistos. Es poden explorar tècniques de scheduling, optimització, intel·ligència artificial, visualització de dades, sistemes de recomanació o disseny d’interfícies. No busquem una tecnologia concreta, sinó una solució funcional, comprensible i adaptable a diferents circuits de recerca.</p>
           </div>
           <div class="margin-bottom">
             <h3 class="margin-bottom">Punt de vista de la salut</h3>
             <p>
-              Reducció de l’aïllament social: permet connectar amb altres joves que viuen situacions similars. Foment de la col·laboració i l’autoestima: cada participant aporta les seves habilitats per superar reptes. Estimulació cognitiva i emocional: el joc combina pensament lògic, creativitat i empatia. Espai de diversió compartida: ofereix un temps d’evasió dins d’un entorn de joc segur i positiu.            </p>
+La recerca en Alzheimer i altres malalties neurodegeneratives requereix sovint combinar moltes exploracions diferents. Aquesta complexitat és necessària científicament i assistencial, però no hauria de traduir-se en una càrrega innecessària per als pacients. Una millor planificació podria permetre concentrar diverses proves en una mateixa visita, reduir temps d’espera i desplaçaments, anticipar requisits i facilitar la comunicació amb els participants. Al mateix temps, ajudaria els equips de recerca a coordinar millor recursos i exploracions. L’objectiu final és molt senzill: fer possible una recerca i assistència d’alta complexitat sense complicar innecessàriament la vida de les persones implicades.  </p>
           </div>
           <br>
           <p>
@@ -105,28 +114,40 @@
           </p>
           <br>
           <div class="margin-bottom text-centered">
-            <b>Proposa:</b> <span>AFANOC</span>
+            <b>Proposa:</b> <span>Hospital de Sant Pau</span>
           </div>
         </div>
       </div>
       <div class="panel large">
-        <h1>Predict to Protect: KIR Decode Challenge per a les Leucèmies Mieloides</h1>
+        <h1>MuscleDecode: desxifrant la ressonància muscular a nens amb malalties neuromusculars rares</h1>
         <div class="text-centered">
           <p class="icon"><i class="fab fa-slack" aria-hidden="true"></i></p>
-          <span>predict-to-protect</span>
+          <span>repte-muscle-decode</span>
         </div>
         <div>
           <p class="margin-bottom">
-              Els gens KIR codifiquen per uns receptors essencials del sistema immunitari, ubicats a les cèl·lules Natural Killer, amb la funció de detectar i eliminar cèl·lules tumorals. La seva complexitat rau en la seva extrema variabilitat: cada persona presenta diferències tant en el nombre de còpies dels gens KIR com en les variants específiques de cada gen. Aquesta regió del genoma ha estat tradicionalment poc estudiada a causa de la seva alta complexitat i el seu elevat grau de polimorfisme. Des del nostre laboratori, hem confirmat que la presència o absència d'algun gen KIR influeix en l'evolució de les leucèmies mieloides. Ara volem anar més enllà per identificar quines variants concretes de cada KIR modulen la resposta immunitària i determinen el curs d'aquestes malalties.          </p>
+Podem intrepretar el que ens expliquen els músculs? Les malalties neuromusculars deixen pistes en les imatges de ressonància magnètica. Alguns músculs acumulen greix, d'altres presenten inflamació o atròfia, i sovint aquestes alteracions segueixen patrons característics que poden ajudar a comprendre i identificar diferents malalties. Però reconèixer aquests patrons no és fàcil: requereix experiència, una observació detallada i la capacitat d'identificar anomalies característiques de malalties que el metge pot ser no havia vist mai. El repte consisteix a desenvolupar una eina capaç d'analitzar ressonàncies musculars, identificar alteracions i transformar allò que veu en una descripció clara i estructurada. Aquesta eina hauria d’ajudar a descriure patrons que, en el futur, podrien ajudar els professionals sanitaris a interpretar les imatges amb més precisió, rapidesa i objectivitat. Ens podeu ajudar a desxifrar el llenguatge dels músculs? </p>
           <div>
             <h3 class="margin-bottom">Punt de vista tecnològic</h3>
             <p>
-              El repte consisteix a desenvolupar un algorisme capaç d'identificar no només la presència o absència dels gens KIR, sinó també les seves variants al·lèliques específiques, utilitzant dades de seqüenciació de la regió KIR. Es podrà adaptar o redissenyar eines bioinformàtiques existents perquè funcionin amb les nostres dades de seqüenciació. Els participants podràn validar els seus mètodes amb 30 mostres de control de genotip conegut, per després aplicar-los a una cohort de 190 pacients amb Leucèmia Mieloide Crònica i 400 controls sans. L'objectiu final és crear models predictius que integrin aquesta informació genètica d'alta resolució amb dades clíniques.            </p>
+Com podem transformar una imatge mèdica en una descripció comprensible de les anomalies que conté? Us proposem desenvolupar una eina capaç d'analitzar imatges de ressonància magnètica muscular de malalts pediàtrics amb malalties neuromuscular infreqüents i identificar i descriure les alteracions presents, de manera similar a com ho faria un especialista. La vostra solució, per example, podria combinar visió per computador, processament d'imatges mèdiques, aprenentatge automàtic, intel·ligència artificial generativa, etc. per tal d’aconseguir que el sistema:
+<ul>
+<li>Reconegui les estructures musculars: identifiqui músculs o grups musculars en imatges de ressonància magnètica.</li>
+<li>Detecti anomalies: alteracions en la intensitat del senyal T1 que mesura la infiltració grassa o atròfia muscular.</li>
+<li>Identifiqui patrons: analitzi la distribució de les anomalies i reconegui quins músculs estan afectats i quins es troben preservats.</li>
+<li>Generi descripcions automàtiques: transformi els resultats de l'anàlisi en un informe estructurat, utilitzant llenguatge mèdic comprensible.</li>
+<li>Faciliti la interpretació: compari la descripció obtinguda amb descripcions existents.</li>
+</ul>
+No cal resoldre TOT el problema! Els equips podran concentrar-se en una part del procés o combinar diferents tecnologies per construir un prototip funcional.
+</p>
           </div>
           <div class="margin-bottom">
             <h3 class="margin-bottom">Punt de vista de la salut</h3>
             <p>
-              La identificació de les variants al·lèliques dels KIR representaria un avenç significatiu cap a la medicina personalitzada en malalties mieloides. Aquest coneixement permetria estratificar els pacients segons el seu risc real i adaptar les estratègies terapèutiques i de seguiment a les seves característiques genètiques individuals. La possibilitat d'identificar variants concretes d'aquest cluster genètic obre nous horitzons no només en leucèmies, sinó també en immunoteràpia, trasplantaments, infertilitat humana i malalties autoimmunitàries. L'objectiu final és oferir als professionals una eina de suport que permeti una avaluació del risc personalitzada per a cada pacient, superant les limitacions que fins ara havia imposat la complexitat d'aquesta regió genòmica.            </p>
+Dues malalties neuromusculars poden causar símptomes semblants en un nen i, en canvi, afectar músculs diferents. La ressonància permet veure-ho: en un múscul, el greix pot haver substituït part del teixit muscular, mentre que el múscul del costat es conserva gairebé intacte. Saber quins músculs estan afectats i quins es conserven dona pistes per orientar el diagnòstic. Aques diagnòstic pot ajudar a millorar la vida del pacient, les seves cures i evitar nou malalts a la seva familia. <br>
+Reconèixer aquests patrons costa, fins i tot als especialistes. Hi ha cents de malalties diferents i algunes malalties són tan rares que potser és el primer cop que en veuen un cas, i la informació està repartida entre molts articles científics.<br>
+El repte és crear una eina que descrigui, múscul per múscul i amb paraules clares, què es veu a la ressonància. Així, els professionals podran comparar la imatge amb altres casos i amb el que s’ha publicat, i tindran més pistes per arribar al diagnòstic.
+</p>
           </div>
           <br>
           <p>
@@ -135,36 +156,7 @@
           </p>
           <br>
           <div class="margin-bottom text-centered">
-            <b>Proposa:</b> <span>Banc de Sang i Teixits</span> amb la col·laboració de l’<span>ICO</span>, l’<span>Institut Josep Carreras</span> i l’<span>Hospital Clínic</span>
-          </div>
-        </div>
-      </div>
-      <div class="panel large">
-        <h1>Monitoritzant els efectes cognitius i de funcionalitat del càncer: detecció i reacció!</h1>
-        <div class="text-centered">
-          <p class="icon"><i class="fab fa-slack" aria-hidden="true"></i></p>
-          <span>deteccio-i-reaccio</span>
-        </div>
-        <div>
-          <p class="margin-bottom">
-              Entre el 15 i el 50% de les persones diagnosticades de càncer presenten dificultats cognitives al llarg del procés oncològic. Aquests problemes inclouen dificultats per mantenir la concentració, pensar amb claredat o rapidesa, i recordar informació recent, noms o paraules que abans els resultaven familiars. També manifesten amb molta freqüència tenir la ment dispersa o més lenta a l’hora de processar la informació. Un dels problemes amb què ens trobem com a professionals de la salut és la detecció d’aquestes dificultats. Per tal de poder-les mesurar adequadament cal realitzar una sèrie proves que consumeixen molt temps tan de pacient com de professional, i els resultats de les quals sovint no representen els dèficits que els pacients reporten. En aquest context, ens agradaria disposar d’una eina digital que els pacients puguin utilitzar des de casa i que mesuri de manera precisa els problemes cognitius que experimenten en el seu dia a dia. A més, ens agradaria que, en funció dels problemes cognitius que reportin, se’ls propossessin recursos psicoeducatius i/o tasques de rehabilitació cognitiva per realitzar en el seu dia a dia amb un seguiment d’aquestes.          <div>
-            <h3 class="margin-bottom">Punt de vista tecnològic</h3>
-            <p>
-              Ens agradaria comptar amb una eina que avaluï els problemes cognitius de persones amb càncer de la manera més ecològica possible. La eina podria comptar, per una banda, amb alguna prova objectiva sensible al seu dèficit, i per altre, una mesura subjectiva com en forma de preguntes diàries sobre les seves dificultats en les àrees esmentades anteriorment. Aquesta avaluació aniria associada a una intervenció en forma de recursos psicoeducatius personalitzats y/o tasques per millorar o compensar les dificultats diàries.
-          </div>
-          <div class="margin-bottom">
-            <h3 class="margin-bottom">Punt de vista de la salut</h3>
-            <p>
-              Els tractaments relacionats amb les dificultats cognitives actuals ofereixen estratègies enfocades a millorar la capacitat cognitiva sense tindre en compte els problemes reals amb els que es troben en el dia a dia, allunyant-se dels reptes que pateixen a la vida diària. Disposar d’una eina digital que ajudi a detectar, monitoritzar i tractar/ compensar les dificultats cognitives que impacten en la vida diària, millorarà la qualitat de vida i funcionalitat de les persones amb càncer. En aquest marc, aquest repte pretén desenvolupar una eina digital que permeti avaluar les dificultats cognitives que presenten en la seva vida quotidiana i que puguin oferir un tractament adaptat i personalitzat a les seves necessitats diàries, sovint canviants.            </p>
-          </div>
-          <br>
-          <p>
-            <strong>Premi: </strong>
-            L'equip guanyador d'aquest repte obtindrà un premi de 100 euros (màxim 4 persones per equip). Podeu trobar les bases de <i>Judging</i> a l'apartat de <i>Regles</i>.
-          </p>
-          <br>
-          <div class="margin-bottom text-centered">
-            <b>Proposa:</b> <span>ICOnnectat</span> i <span>ICO</span>
+            <b>Proposa:</b> <span>Vall d'Hebron</span>
           </div>
         </div>
       </div>

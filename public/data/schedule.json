@@ -16,7 +16,7 @@
 					"startHour": "17:00",
 					"endHour": "17:45",
 					"localization": "Entrada de l'auditori de l'edifici Vèrtex",
-					"description": "Vine amb un carnet identificatiu per poder fer el teu registre i gaudir de l'esdeveniment"
+					"description": "Vine amb el QR i un carnet identificatiu per poder fer el teu registre i gaudir de l'esdeveniment"
 				},
 				{
 					"id": "1",
@@ -35,7 +35,7 @@
 				},
 				{
 					"id": "3",
-					"title": "Xerrada: Hack the Uterus!",
+					"title": "Xerrada: Menjar i respirar amb seguretat: quan és el moment de la gastrostomia en l'ELA?",
 					"startHour": "19:00",
 					"endHour": "19:30",
 					"localization": "Aula A6001",
@@ -43,7 +43,7 @@
 				},
 				{
 					"id": "4",
-					"title": "Xerrada: Ataquem bé al tumor infantil medul·loblastoma!",
+					"title": "Xerrada: Plan Better, Research Better",
 					"startHour": "19:00",
 					"endHour": "19:30",
 					"localization": "Aula A6002",
@@ -51,7 +51,7 @@
 				},
 				{
 					"id": "5",
-					"title": "Xerrada: Monitoritzant els efectes cognitius i de funcionalitat del càncer",
+					"title": "Xerrada: MuscleDecode",
 					"startHour": "19:30",
 					"endHour": "20:00",
 					"localization": "Aula A6001",
@@ -59,7 +59,7 @@
 				},
 				{
 					"id": "6",
-					"title": "Xerrada: Predict to Protect",
+					"title": "Xerrada: Demà, millor",
 					"startHour": "19:30",
 					"endHour": "20:00",
 					"localization": "Aula A6002",
@@ -80,6 +80,14 @@
 					"endHour": "21:30",
 					"localization": "Aula A6001",
 					"description": "\uD83D\uDC68\u200D\uD83D\uDC69\u200D\uD83D\uDC67\u200D\uD83D\uDC67 No tens equip? Aquesta és la teva oportunitat! Vine i troba gent amb la que poder crear un projecte"
+				},
+				{
+					"id": "81",
+					"title": "Mentor Meeting",
+					"startHour": "21:00",
+					"endHour": "21:30",
+					"localization": "Aula A6002",
+					"description": "\uD83D\uDC68\u200D\uD83D\uDC69\u200D\uD83D\uDC67\u200D\uD83D\uDC67 Els mentors de reptes i tecnològics es reuneixen"
 				},
 				{
 					"id": "9",
@@ -117,11 +125,11 @@
 				},
 				{
 					"id": "13",
-					"title": "Activitat: Life game! Desmuntant mites contra el càncer!",
+					"title": "Activitat: The Coord-Game Competition!",
 					"startHour": "10:00",
 					"endHour": "11:30",
 					"localization": "A6101-A6102",
-					"description": "Tot i que les causes del càncer són complexes i encara no del tot conegudes —ja que hi intervenen múltiples factors, incloses les diferències individuals—, adoptar hàbits de vida saludables pot contribuir significativament a reduir el risc de patir-lo."
+                                        "description": "Com van les teves habilitats de coordinació amb el teu equip? Farem una competició entre equips i, a més, entendrem una mica que pot significar tenir un problema neuromuscular o neurodegeneratiu! Tindrem premis pels guanyadors!"
 				},
 				{
 					"id": "14",

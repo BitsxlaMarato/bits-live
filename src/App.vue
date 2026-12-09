@@ -28,11 +28,17 @@
           <li :class="isActive('/schedule')">
             <router-link to="/schedule">Horari</router-link>
           </li>
+          <li :class="isActive('/maps')">
+            <router-link to="/maps">Mapa</router-link>
+          </li>
           <li :class="isActive('/donations')">
-            <a href="https://www.migranodearena.org/ca/repte/bitsxlamarato-2026" target="_blank" class="external-link">Donatius</a>
+            <a href="https://www.migranodearena.org/ca/repte/bitsxlamarato-2026" target="_blank" class="external-link">Donatiu</a>
           </li>
           <li :class="isActive('/challenges')">
             <router-link to="/challenges">Reptes</router-link>
+          </li>
+          <li :class="isActive('/mentors')">
+            <router-link to="/mentors">Mentors</router-link>
           </li>
           <li :class="isActive('/activities')">
             <router-link to="/activities">Activitats</router-link>
@@ -40,8 +46,8 @@
           <li :class="isActive('/rules')">
             <router-link to="/rules">Regles</router-link>
           </li>
-          <li :class="isActive('/maps')">
-            <router-link to="/maps">Mapa</router-link>
+          <li :class="isActive('/help')">
+            <router-link to="/help">Ajuda</router-link>
           </li>
         </ul>
       </nav>
@@ -59,8 +65,11 @@
           <li :class="isActive('/schedule')">
             <router-link to="/schedule">Horari</router-link>
           </li>
+          <li :class="isActive('/maps')">
+            <router-link to="/maps">Mapa</router-link>
+          </li>
           <li :class="isActive('/donations')">
-            <a href="https://www.migranodearena.org/ca/repte/bitsxlamarato-2026" target="_blank" class="external-link">Donatius</a>
+            <a href="https://www.migranodearena.org/ca/repte/bitsxlamarato-2026" target="_blank" class="external-link">Donatiu</a>
           </li>
           <li @click="toggleFullscreen" id="countdown-li">
             <Countdown/>
@@ -68,14 +77,17 @@
           <li :class="isActive('/challenges')">
             <router-link to="/challenges">Reptes</router-link>
           </li>
+          <li :class="isActive('/mentors')">
+            <router-link to="/mentors">Mentors</router-link>
+          </li>
           <li :class="isActive('/activities')">
             <router-link to="/activities">Activitats</router-link>
           </li>
           <li :class="isActive('/rules')">
             <router-link to="/rules">Regles</router-link>
           </li>
-          <li :class="isActive('/maps')">
-            <router-link to="/maps">Mapa</router-link>
+          <li :class="isActive('/help')">
+            <router-link to="/help">Ajuda</router-link>
           </li>
         </ul>
       </nav>
