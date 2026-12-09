@@ -2,12 +2,12 @@
 	"version": 2,
 	"message": "",
 	"baseTimeOffset":"-60",
-	"countdownStart":"12/12/2026 19:00",
+	"countdownStart":"11/12/2026 19:00",
 	"days":
 	[
 		{
 			"name": "Divendres",
-			"date":"12/12/2026",
+			"date":"11/12/2026",
 			"events":
 			[
 				{
@@ -99,7 +99,7 @@
 		},
 		{
 			"name":"Dissabte",
-			"date":"13/12/2026",
+			"date":"12/12/2026",
 			"events":
 			[
 				{
@@ -165,7 +165,7 @@
 		},
 		{
 			"name":"Diumenge",
-			"date":"14/12/2026",
+			"date":"13/12/2026",
 			"events":
 			[
 				{
